@@ -1,10 +1,11 @@
 # Hi, I'm Sam Peng (`P3ngSaM`)
 
-Full-stack engineer building **100% browser-local, zero-upload privacy & bookkeeping utilities** — disconnect your Wi-Fi to prove 0 bytes leave your machine.
+Full-stack engineer building **100% browser-local, zero-upload bookkeeping, tax-prep & PDF privacy utilities** — disconnect your Wi-Fi to prove 0 bytes leave your machine.
 
-### Live Product
+### Live Product Suite
 
-- **[LocalStatement](https://localstatement.p3ngsam.com/)** — 4 offline-ready browser tools built for tax season (`$12` one-time, no subscription):
+- **[LocalStatement](https://localstatement.p3ngsam.com/)** — 5 offline-ready browser tools built for tax season (`$12` early-bird one-time, no subscription):
+  - **[1099-K & Payout Reconciler](https://localstatement.p3ngsam.com/reconcile/)** — bridges IRS Form 1099-K Box 1a vs Stripe, Shopify & PayPal payouts with balanced double-entry clearing journals (`$0.00` residual) and 4-tab live-formula CPA Excel workpapers
   - **Bank Statement PDF -> CSV / Excel / QuickBooks (`.qbo`)** with integer-cent running balance checks
   - **[True Irreversible PDF Redactor](https://localstatement.p3ngsam.com/redact/)** — physically overwrites canvas pixels and strips all `/Info` & XMP metadata
   - **[Bank CSV Cleaner & Deduplicator](https://localstatement.p3ngsam.com/csv-to-qbo/)** — merges overlapping months, fixes `DD/MM` vs `MM/DD` & credit card sign flips, exports QuickBooks / Xero / QBO
@@ -12,7 +13,8 @@ Full-stack engineer building **100% browser-local, zero-upload privacy & bookkee
 
 ### Open-Source CLI Tools (MIT, Zero Dependencies)
 
-- **[pdf-redaction-audit](https://github.com/P3ngSaM/pdf-redaction-audit)** — Local Node + Python checker that detects whether "black-boxed" PDFs still leak hidden text, sensitive patterns, or metadata (never prints raw matched values).
+- **[stripe-1099k-reconcile](https://github.com/P3ngSaM/stripe-1099k-reconcile)** — Local Node CLI reconciling Stripe, Shopify & PayPal CSVs against bank deposits and Form 1099-K Box 1a with integer-cent conservation proofs.
+- **[pdf-redaction-audit](https://github.com/P3ngSaM/pdf-redaction-audit)** — Local Node + Python checker detecting whether "black-boxed" PDFs still leak hidden text, sensitive patterns, or metadata (never prints raw matched values).
 - **[bank-csv-to-qbo](https://github.com/P3ngSaM/bank-csv-to-qbo)** — Offline Node CLI to clean, merge, deduplicate, and convert messy bank CSVs into QuickBooks Online (3/4-col), Xero CSV, or OFX 1.02 / `.qbo`.
 
 ### Technical Write-Ups
