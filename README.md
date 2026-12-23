@@ -14,6 +14,7 @@ Full-stack engineer building **100% browser-local, zero-upload bookkeeping, tax-
 ### Open-Source CLI Tools (MIT, Zero Dependencies)
 
 - **[stripe-1099k-reconcile](https://github.com/P3ngSaM/stripe-1099k-reconcile)** — Local Node CLI reconciling Stripe, Shopify & PayPal CSVs against bank deposits and Form 1099-K Box 1a with integer-cent conservation proofs.
+- **[contract-redline-audit](https://github.com/P3ngSaM/contract-redline-audit)** — Zero-dependency Node CLI auditing freelance SOWs, NDAs & leases for 12 common red-flag clauses + HTML/formula-safe redline memos ([browser UI](https://localstatement.p3ngsam.com/contract-check/))
 - **[pdf-redaction-audit](https://github.com/P3ngSaM/pdf-redaction-audit)** — Local Node + Python checker detecting whether "black-boxed" PDFs still leak hidden text, sensitive patterns, or metadata (never prints raw matched values).
 - **[bank-csv-to-qbo](https://github.com/P3ngSaM/bank-csv-to-qbo)** — Offline Node CLI to clean, merge, deduplicate, and convert messy bank CSVs into QuickBooks Online (3/4-col), Xero CSV, or OFX 1.02 / `.qbo`.
 
