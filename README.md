@@ -21,5 +21,6 @@ Full-stack engineer building **100% browser-local, zero-upload bookkeeping, tax-
 ### Technical Write-Ups
 
 - [How I Built a Zero-Upload Bank Statement PDF Parser in the Browser with pdf.js and Integer-Cent Verification](https://dev.to/sam_peng/how-i-built-a-zero-upload-bank-statement-pdf-parser-in-the-browser-with-pdfjs-and-integer-cent-1b4e)
+- [Reconciling Amazon Seller Central Flat File V2 Settlement TSVs in Pure JS (24 Columns, Reserves & $0.00 Residual)](https://dev.to/sam_peng/reconciling-amazon-seller-central-flat-file-v2-settlement-tsvs-in-pure-js-24-columns-reserves--4m4a)
 - [Reconciling Form 1099-K Box 1a Against Stripe & Shopify Payouts with Integer-Cent Double-Entry Math (Zero Uploads)](https://dev.to/sam_peng/reconciling-form-1099-k-box-1a-against-stripe-shopify-payouts-with-integer-cent-double-entry-math-162e)
 - [Why Black Boxes Don't Redact PDFs (and How I Built a 60-Line Pure-JS PDF 1.4 Flattener + Zero-Dep Leak Auditor)](https://dev.to/sam_peng/why-black-boxes-dont-redact-pdfs-and-how-i-built-a-60-line-pure-js-pdf-14-flattener-zero-dep-3b9c)
